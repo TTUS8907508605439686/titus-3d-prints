@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Request a custom 3D print from Titus 3D Prints. Share your idea and get a quote.">
+<title>Titus 3D Prints | Custom Creations</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--line:#243650;--blue:#38a5ff;--text:#f4f8ff;--muted:#9eafc6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#12345a 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.55 system-ui,Segoe UI,sans-serif}
+header{max-width:1100px;margin:auto;padding:26px 22px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:900;letter-spacing:.04em;font-size:1.2rem}.brand span{color:var(--blue)}a{color:inherit;text-decoration:none}
+.pill{border:1px solid #2b527b;border-radius:999px;padding:8px 14px;color:#b8ddff;font-size:.85rem}
+main{max-width:1100px;margin:auto;padding:45px 22px 80px}.hero{max-width:720px;margin:20px 0 42px}.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.15em;font-size:.78rem}
+h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.02;letter-spacing:-.055em;margin:14px 0 20px}h1 span{color:var(--blue)}.lead{color:var(--muted);font-size:1.12rem;max-width:620px}
+.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:22px;align-items:start}
+.panel{background:linear-gradient(145deg,#111d30,#0c1422);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 18px 50px #0005}
+h2{margin:0 0 8px;font-size:1.55rem}.hint{color:var(--muted);margin:0 0 22px;font-size:.93rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.wide{grid-column:1/-1}label{font-size:.9rem;font-weight:700;color:#dceaff}
+input,select,textarea{width:100%;background:#080f1b;border:1px solid #2a3d58;border-radius:11px;color:white;padding:13px 14px;font:inherit;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #38a5ff22}textarea{min-height:120px;resize:vertical}input[type=file]{padding:10px}
+button{border:0;border-radius:12px;background:linear-gradient(100deg,#1688e8,#46b5ff);color:#06101d;font-weight:900;font-size:1rem;padding:15px 20px;cursor:pointer;width:100%;margin-top:18px}
+button:disabled{opacity:.6;cursor:wait}.fine{font-size:.8rem;color:var(--muted);margin-top:12px}.status{margin-top:14px;font-weight:700}.side h3{margin:0 0 10px}.benefit{padding:13px 0;border-bottom:1px solid var(--line);color:#c7d6e9}.benefit:last-child{border:0}.dot{color:var(--blue);margin-right:8px}footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:.85rem}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.wide{grid-column:auto}main{padding-top:25px}.panel{padding:20px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://titus3dprint.store/">TITUS<span>3D</span> PRINTS</a><span class="pill">CUSTOM-MADE • MADE FOR YOU</span></header>
+<main>
+<section class="hero"><div class="eyebrow">Your idea. Printed.</div><h1>Make it <span>personal.</span></h1><p class="lead">Tell us what you want created. From custom keychains and nameplates to unique one-of-a-kind prints, we'll review your idea and get back to you with a quote.</p></section>
+<div class="layout">
+<section class="panel"><h2>Request a custom print</h2><p class="hint">Share a few details so we can bring your idea to life.</p>
+<form id="orderForm"><div class="grid">
+<div class="field"><label for="name">Your name *</label><input id="name" name="name" required maxlength="100" autocomplete="name"></div>
+<div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" required maxlength="200" autocomplete="email"></div>
+<div class="field"><label for="item">What would you like? *</label><select id="item" name="item" required><option value="">Choose an item</option><option>Custom keychain</option><option>Nameplate / sign</option><option>Logo or brand item</option><option>Figurine / decoration</option><option>Replacement part</option><option>Other custom design</option></select></div>
+<div class="field"><label for="quantity">Quantity *</label><input id="quantity" name="quantity" type="number" min="1" max="100" value="1" required></div>
+<div class="field"><label for="color">Main color</label><input id="color" name="color" placeholder="e.g. electric blue"></div>
+<div class="field"><label for="secondColor">Second color (optional)</label><input id="secondColor" name="secondColor" placeholder="e.g. black"></div>
+<div class="field wide"><label for="details">Describe your design *</label><textarea id="details" name="details" required maxlength="3000" placeholder="Include text, size, style, measurements, and any other details..."></textarea></div>
+<div class="field wide"><label for="reference">Reference image (optional)</label><input id="reference" name="reference" type="file" accept="image/png,image/jpeg,image/webp"></div>
+<div class="field wide"><label><input type="checkbox" required style="width:auto;margin-right:8px"> I understand this is a quote request, not a paid order.</label></div>
+</div><button id="submitBtn" type="submit">Send custom request →</button><div id="status" class="status" role="status" aria-live="polite"></div><p class="fine">We'll review your request and email you about pricing and next steps. No payment is taken on this form.</p></form>
+</section>
+<aside class="panel side"><h3>How it works</h3><div class="benefit"><span class="dot">01</span>Tell us what you want made.</div><div class="benefit"><span class="dot">02</span>We'll review the design and confirm what's possible.</div><div class="benefit"><span class="dot">03</span>You'll receive a quote and payment instructions.</div><div class="benefit"><span class="dot">04</span>After payment, we'll make your custom print.</div><p class="fine">Custom prices depend on size, material, colors, print time, and design complexity.</p></aside>
+</div></main><footer>© <span id="year"></span> Titus 3D Prints · Custom 3D printing</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const form=document.getElementById('orderForm'),statusEl=document.getElementById('status'),btn=document.getElementById('submitBtn');
+form.addEventListener('submit',async e=>{e.preventDefault();statusEl.textContent='';const file=document.getElementById('reference').files[0];if(file&&file.size>5*1024*1024){statusEl.textContent='Please choose an image under 5 MB.';return}
+btn.disabled=true;btn.textContent='Sending…';
+try{const data=new FormData(form);const response=await fetch('/api/order',{method:'POST',body:data});const result=await response.json();if(!response.ok)throw new Error(result.error||'Could not send your request.');statusEl.textContent='Request sent! We’ll contact you by email soon.';statusEl.style.color='#72e6ad';form.reset();}
+catch(err){statusEl.textContent=err.message;statusEl.style.color='#ff9a9a';}
+finally{btn.disabled=false;btn.textContent='Send custom request →';}
+});
+</script>
+</body>
+</html>
