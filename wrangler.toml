@@ -2,6 +2,10 @@ name = "titus-3d-prints"
 main = "worker/index.js"
 compatibility_date = "2026-12-26"
 
+[[kv_namespaces]]
+binding = "ORDERS"
+id = "06efa5a255674f2c9a72f7baaefad011"
+
 [assets]
 directory = "./public"
 binding = "ASSETS"
